@@ -1,3 +1,5 @@
+/*EXTERN FONT*/
+
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
 * {
@@ -10,7 +12,7 @@
 
 body {
     background-color: whitesmoke;
-    font-family: "Roboto", sans-serif;
+    font-family: 'Roboto', sans-serif;
     padding-bottom: 1rem;
 }
 
@@ -120,6 +122,15 @@ blockquote {
     margin-top: 30px;
 }
 
+.profile-picture blockquote {
+    font-size: inherit;
+    padding-left: 0;
+}
+
+.profile-picture i {
+    margin-left: 10px;
+}
+
 /*Ul lista*/
 
 .tags {
@@ -146,8 +157,9 @@ blockquote {
     body {
         width: 80%;
         min-width: 45ch;
-        max-width: 75ch;
+        max-width: 55ch;
         margin: 0 auto;
+        font-size: 1.2rem;
     }
 
     .tags {
